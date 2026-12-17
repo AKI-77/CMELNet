@@ -1,0 +1,19 @@
+CMELNet
+Copyright 2026 CMELNet contributors
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+TransNeXt
+Copyright 2023 - present, Dai Shi
+https://github.com/DaiShiResearch/TransNeXt
+Revision c8a99743b60ac94ac8d2bf66ffe164a440dcfe21, Apache-2.0.
+cmelnet/attention_native.py is the original PyTorch implementation.
+cmelnet/transnext.py uses package-relative and current timm imports, CPU
+positional buffers, explicit meshgrid indexing and intermediate feature
+outputs. Unused factories, registry hooks and CUDA-specific imports were
+removed. Pretrained weights are distributed separately by the original author.
+
+The fixed-grid spline matcher in cmelnet/kan.py implements the KAN formulation
+of Liu et al. (arXiv:2404.19756), with the basis expansion and initialization
+approach of Blealtan's efficient-kan (https://github.com/Blealtan/efficient-kan).
+The gradient equalization term follows Tan et al., Equalization Loss v2,
+CVPR 2021, adapted to single-label image classification.
